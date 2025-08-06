@@ -1,2 +1,2 @@
-# Rav4ik
-new_cypress-main
+# CYPRESS.JS
+Пример автоматизации клиентской части с помощью Cypress.
